@@ -1,0 +1,30 @@
+Welcome to the File Size Calculator Application
+
+This is a comprehensive Java application designed to analyze documents and provide detailed statistics. The application supports various file formats including text files, PDF documents, and Word documents.
+
+Key Features:
+- File size calculation in appropriate units (B, KB, MB)
+- Word count and character count analysis
+- Advanced text statistics including longest word detection
+- Average word length calculation
+- Sentence and paragraph counting
+- Word frequency analysis
+
+The application uses Java Swing for the graphical user interface, making it user-friendly and intuitive. It's perfect for students learning Java programming and file I/O operations.
+
+Technical Implementation:
+The application demonstrates several important programming concepts including file handling, string manipulation, GUI development, and algorithm implementation. The code is well-structured and includes comprehensive error handling.
+
+This sample document contains multiple paragraphs to test the paragraph counting functionality. Each paragraph is separated by blank lines to ensure proper detection.
+
+The word frequency analysis feature identifies the most commonly used words in the document. This can be useful for content analysis and text processing applications.
+
+Advanced features include:
+- Clean word detection (removing punctuation)
+- Statistical analysis of text content
+- User-friendly interface with clear result display
+- Support for multiple file formats
+
+The application is designed to be educational and practical, serving as both a learning tool and a useful utility for document analysis.
+
+Thank you for using the File Size Calculator for Documents!
